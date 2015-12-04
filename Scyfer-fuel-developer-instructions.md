@@ -1,4 +1,4 @@
-As this repository is a fork of a repo that is under heavy development, we need a strategy that allows us to keep track of *their* changes, but also allows us to maintain our custom features. 
+As this repository is a fork of a repo that is under heavy development, we need a strategy that allows us to keep track of *their* (i.e., mila-udem) changes, but also allows us to maintain our custom features. 
 
 We maintain a branch `mila-udem-master`, which we keep free of all non-accepted features. We can simply pull new changes from the mila-udem/fuel repo to this branch, and merge `mila-udem-master` into `master` when necessary.
 
